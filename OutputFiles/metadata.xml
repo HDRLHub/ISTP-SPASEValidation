@@ -12,9 +12,15 @@
          <Acknowledgement>Users should acknowledge the sources of data used in all publications, presentations, and reports using an appropriate DOI. Appropriate acknowledgement to institutions, personnel, and funding agencies should be given, including acknowledging the IMAP Mission Principal Investigator, Prof. David J. McComas of Princeton University (Contract #80GSFC19C0027). IMAP Rules-of-the-Road for data usage can be found in the IMAP CMAD.</Acknowledgement>
          <ReleaseDate>yyyy-mm-ddT00:00:00Z</ReleaseDate>
          <Contact>
-	    <PersonID>spase://SMWG/Person/David.J.McComas</PersonID>
-	    <Role>PrincipalInvestigator</Role>
+	    	<PersonID>Prof. David J. McComas, J. Burch, C. Russell, W. Magnus</PersonID>
+	    	<Role>PrincipalInvestigator</Role>
+			<Note>Affiliation: Princeton University, SWRI, UCLA, IWF</Note>
          </Contact>
+         <Contact>
+	    	<PersonID>James Smith</PersonID>
+	    	<Role>PrincipalInvestigator</Role>
+			<Note>Affiliation: MIT</Note>
+         </Contact>		  
          <InformationURL>
             <Name>IMAP The Interstellar Mapping and Acceleration Probe</Name>
             <URL>https://imap.princeton.edu/</URL>
