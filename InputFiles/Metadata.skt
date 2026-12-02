@@ -36,9 +36,11 @@
                                              "Omnidirectional Species " -
                                              "Intensities Data" } .
 
-  "PI_name"             1:    CDF_CHAR     { "Prof. David J. McComas, J. Burch, C. Russell, W. Magnus" } .
+  "PI_name"             1:    CDF_CHAR     { "Prof. David J. McComas, J. Burch, C. Russell, W. Magnus" } 
+						2:    CDF_CHAR     { "James Smith" } .
 
-  "PI_affiliation"      1:    CDF_CHAR     { "Princeton University, SWRI, UCLA, IWF" } .
+  "PI_affiliation"      1:    CDF_CHAR     { "Princeton University, SWRI, UCLA, IWF" } 
+						2:    CDF_CHAR     { "MIT" } .
 
   "Discipline"          1:    CDF_CHAR     { "Solar Physics>Heliospheric" -
                                              " Physics" } .
@@ -184,7 +186,7 @@
   "DISPLAY_TYPE"
   "DICT_KEY"
   "VAR_NOTES"
-  "SI_conv"
+  "SI_CONVERSION"
   "AVG_TYPE"
   "FRAME"
   "COORDINATE_SYSTEM"
@@ -268,7 +270,7 @@
     "VAR_NOTES"   CDF_CHAR     { "Catch-all bin for counts that do not " -
                                  "fall into any CoDICE Hi species " -
                                  "classification bin." }
-    "SI_conv"     CDF_CHAR     { " > " }
+    "SI_CONVERSION"     CDF_CHAR     { " > " }
     "AVG_TYPE"    CDF_CHAR     { "Example avg_type entry" }
     "FRAME"       CDF_CHAR     { "vector>gse_xyz" }
     "COORDINATE_SYSTEM"
@@ -315,7 +317,7 @@
     "VAR_NOTES"   CDF_CHAR     { "Catch-all bin for counts that do not " -
                                  "fall into any CoDICE Hi species " -
                                  "classification bin." }
-    "SI_conv"     CDF_CHAR     { " > " }
+    "SI_CONVERSION"     CDF_CHAR     { " > " }
     "AVG_TYPE"    CDF_CHAR     { "Example avg_type entry" }
     "FRAME"       CDF_CHAR     { "vector>wgs84_xyz" }
     "COORDINATE_SYSTEM"
@@ -361,7 +363,7 @@
     "VAR_NOTES"   CDF_CHAR     { "Catch-all bin for counts that do not " -
                                  "fall into any CoDICE Hi species " -
                                  "classification bin." }
-    "SI_conv"     CDF_CHAR     { " > " }
+    "SI_CONVERSION"     CDF_CHAR     { " > " }
     "AVG_TYPE"    CDF_CHAR     { "Example avg_type entry" }
     "FRAME"       CDF_CHAR     { "vector>wgs60_xyz" }
     "COORDINATE_SYSTEM"
@@ -408,7 +410,7 @@
     "VAR_NOTES"   CDF_CHAR     { "Catch-all bin for counts that do not " -
                                  "fall into any CoDICE Hi species " -
                                  "classification bin." }
-    "SI_conv"     CDF_CHAR     { " > " }
+    "SI_CONVERSION"     CDF_CHAR     { " > " }
     "AVG_TYPE"    CDF_CHAR     { "Example avg_type entry" }
     "COORDINATE_SYSTEM"
                   CDF_CHAR     { "instrument frame" }
@@ -453,7 +455,7 @@
     "VAR_NOTES"   CDF_CHAR     { "Catch-all bin for counts that do not" -
                                  "fall into any CoDICE Hi species " -
                                  "classification bin." }
-    "SI_conv"     CDF_CHAR     { " > " }
+    "SI_CONVERSION"     CDF_CHAR     { " > " }
     "AVG_TYPE"    CDF_CHAR     { "Example avg_type entry" }
     "COORDINATE_SYSTEM"
                   CDF_CHAR     { "fake frame" }
@@ -497,7 +499,7 @@
     "VAR_NOTES"   CDF_CHAR     { "Catch-all bin for counts that do not " -
                                  "fall into any CoDICE Hi species " -
                                  "classification bin." }
-    "SI_conv"     CDF_CHAR     { " > " }
+    "SI_CONVERSION"     CDF_CHAR     { " > " }
     "AVG_TYPE"    CDF_CHAR     { "Example avg_type entry" }
     "COORDINATE_SYSTEM"
                   CDF_CHAR     { "instrument frame" }
