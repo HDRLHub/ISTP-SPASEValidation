@@ -36,9 +36,9 @@
                                              "Omnidirectional Species " -
                                              "Intensities Data" } .
 
-  "PI_name"             1:    CDF_CHAR     { "Prof. David J. McComas" } .
+  "PI_name"             1:    CDF_CHAR     { "Prof. David J. McComas, J. Burch, C. Russell, W. Magnus" } .
 
-  "PI_affiliation"      1:    CDF_CHAR     { "Princeton University" } .
+  "PI_affiliation"      1:    CDF_CHAR     { "Princeton University, SWRI, UCLA, IWF" } .
 
   "Discipline"          1:    CDF_CHAR     { "Solar Physics>Heliospheric" -
                                              " Physics" } .
